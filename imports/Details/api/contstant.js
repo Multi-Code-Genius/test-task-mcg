@@ -1,0 +1,80 @@
+export const DATA = [
+  {
+    id: "1",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "2",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "3",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "4",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "5",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "6",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "7",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "8",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "9",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "9",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "10",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "11",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+  {
+    id: "12",
+    name: "T-SHIRT WITH TAPE DETAILS",
+    price: "30",
+    desc: "Exercitation dolore ipsum mollit aliqua labore ipsum anim ex proident non laboris ullamco non.",
+  },
+];
